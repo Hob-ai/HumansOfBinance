@@ -54,3 +54,4 @@ A community-driven meme token built on BNB Smart Chain (BSC) and compatible with
 
 - **X (Twitter):** [HumansOfBinance](https://x.com/Humanofbinances?t=_cOR12mvFeyTMlqr0BX5tw&s=09)
 - **Telegram:** [Humans Of Binance CTO](https://t.me/HumansOfBinanceCto)
+-  **X (Website):** [HumansOfBinance][https://x.com/Humanofbinances?t=_cOR12mvFeyTMlqr0BX5tw&s=09](https://humansofbinance.xyz/
